@@ -65,7 +65,7 @@ rand = "0.9.3"
 regex = "1.12.3"
 reqwest = "0.12.28"
 rust-i18n = "3.1.5"
-sha2 = "0.10.9"
+sha2 = "0.11.0"
 seelen-core = { path = "libs/core" }
 slu-ipc = { path = "libs/slu-ipc" }
 slu-utils = { path = "libs/utils" }
